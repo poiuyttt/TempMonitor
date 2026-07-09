@@ -3,6 +3,8 @@ using Microsoft.Extensions.DependencyInjection;
 using Microsoft.Extensions.Hosting;
 using Microsoft.Extensions.Logging;
 using NLog.Extensions.Logging;
+using TempMonitor.Communication;
+using TempMonitor.Communication.interfaces;
 using TempMonitor.Configuration;
 using TempMonitor.Data;
 using TempMonitor.Data.Repositories;
@@ -30,6 +32,7 @@ internal static class Program
         builder.Services.AddSingleton<IAlarmRepository, AlarmRepository>();
         builder.Services.AddSingleton<IUserRepository, UserRepository>();
         builder.Services.AddSingleton<IOperationLogRepository, OperationLogRepository>();
+        builder.Services.AddSingleton<ISensorClient, ModbusRtuClient>();
 
         var app = builder.Build();
 

@@ -9,6 +9,8 @@
     <AcceptNPOIOSMFLicense>true</AcceptNPOIOSMFLicense>
   </PropertyGroup>
   <ItemGroup>
+    <PackageReference Include="NModbus.Serial" Version="3.0.14" />
+    <PackageReference Include="System.IO.Ports" Version="10.0.9" />
     <PackageReference Include="WinForms.DataVisualization" Version="1.9.2" />
     <PackageReference Include="Microsoft.Extensions.DependencyInjection" Version="8.0.1" />
     <PackageReference Include="Microsoft.Extensions.Hosting" Version="8.0.0" />
