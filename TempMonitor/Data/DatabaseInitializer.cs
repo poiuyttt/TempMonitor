@@ -54,7 +54,7 @@ namespace TempMonitor.Data
             );
         ";
             await cmd.ExecuteNonQueryAsync();
-            Logger.Info("Database tables ensured.");
+            Logger.Info("数据库表已就绪");
 
             // 首次启动：若无用户则创建 admin（PBKDF2 随机密码，明文写入日志）
             var checkCmd = connection.CreateCommand();

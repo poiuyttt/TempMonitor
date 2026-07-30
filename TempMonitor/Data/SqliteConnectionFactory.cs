@@ -18,7 +18,7 @@ namespace TempMonitor.Data
             _connectionString = connectionString;
         }
 
-        public SqliteConnection CreateConnection()
+        public virtual SqliteConnection CreateConnection()
         {
             var connection = new SqliteConnection(_connectionString);
             connection.Open();

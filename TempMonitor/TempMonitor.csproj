@@ -25,5 +25,22 @@
   <ItemGroup>
     <None Update="appsettings.json" CopyToOutputDirectory="PreserveNewest" />
     <None Update="nlog.config" CopyToOutputDirectory="PreserveNewest" />
+
+    <!-- WinForms 设计器声明 -->
+    <Compile Update="Presentation\LoginForm.cs"><SubType>Form</SubType></Compile>
+    <Compile Update="Presentation\LoginForm.Designer.cs"><DependentUpon>LoginForm.cs</DependentUpon></Compile>
+    <EmbeddedResource Update="Presentation\LoginForm.resx"><DependentUpon>LoginForm.cs</DependentUpon></EmbeddedResource>
+
+    <Compile Update="Presentation\MainForm.cs"><SubType>Form</SubType></Compile>
+    <Compile Update="Presentation\MainForm.Designer.cs"><DependentUpon>MainForm.cs</DependentUpon></Compile>
+    <EmbeddedResource Update="Presentation\MainForm.resx"><DependentUpon>MainForm.cs</DependentUpon></EmbeddedResource>
+
+    <Compile Update="Presentation\HistoryForm.cs"><SubType>Form</SubType></Compile>
+    <Compile Update="Presentation\HistoryForm.Designer.cs"><DependentUpon>HistoryForm.cs</DependentUpon></Compile>
+    <EmbeddedResource Update="Presentation\HistoryForm.resx"><DependentUpon>HistoryForm.cs</DependentUpon></EmbeddedResource>
+
+    <Compile Update="Presentation\SettingsForm.cs"><SubType>Form</SubType></Compile>
+    <Compile Update="Presentation\SettingsForm.Designer.cs"><DependentUpon>SettingsForm.cs</DependentUpon></Compile>
+    <EmbeddedResource Update="Presentation\SettingsForm.resx"><DependentUpon>SettingsForm.cs</DependentUpon></EmbeddedResource>
   </ItemGroup>
 </Project>
